@@ -12,7 +12,7 @@ Maven
 
 Checkstyle
 
-JUnit (if applicable)
+JUnit 
 
 Code Quality
 
